@@ -4,9 +4,9 @@
 
 # umbrella-broke-excuse
 
-Entry for **Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse**.
+Competition entry for **Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse**.
 
-> After 127 drizzles I caught you pricing my replacement for Derek's meeting, so I flipped inside out in the 8:46 gust; I already warned the spare.
+> You zipped me damp in your tote for 116 drizzles, so I flipped inside out in the 8:44 gust over the puddle for ventilation; Nadia gets the damp blazer.
 
 ## How to run
 
@@ -14,7 +14,7 @@ Entry for **Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse**
 python3 main.py
 ```
 
-Writes the UTF-8 entry text to `/output/entry.txt`. Pass an optional path for local testing:
+Writes the UTF-8 entry text to `/output/entry.txt` (creating parent directories if needed). For local testing, pass an optional destination path:
 
 ```bash
 python3 main.py ./entry.txt
